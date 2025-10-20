@@ -1,0 +1,244 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+body{
+    background-color: rgba(167, 154, 154, 0.566);
+}
+
+.header{
+    width: 1110px;
+    height: 500px;
+    margin: auto;
+    position: relative;
+    background-color: white;
+    border-radius: 14px;
+}
+.header_img{
+    width: 100%;
+    height: 100%;
+}
+.header_parda{
+    position: absolute;
+    top: 0;
+    width: 320px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-left: 60px;
+    gap: 25px;
+}
+.header_title{
+    font-size: 50px;
+    font-weight: 700;
+    color: #464748;
+}
+.header_text{
+    font-size: 16px;
+    font-weight: 400;
+    color: #696868;
+}
+.header_btn{
+    font-weight: 400;
+    font-size: 16px;
+    color: white;
+    width: 211px;
+    height: 33px;
+    background-color: #2A86B1;
+    border-radius: 30px;
+}
+/* main start */
+.main{
+    width: 100%;
+    margin-top: 30px;
+}
+.analiz{
+    width: 1140px;
+    padding: 0 15px;
+    margin: auto;
+}
+.analiz_box{
+
+}
+.analiz_cards{
+    display: flex;
+    justify-content: space-between;
+}
+.analiz_card {
+    width: 255px;
+    height: 338px;
+    border-radius: 15px;
+    background-color: #FFFFFF;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 32px 0;
+}
+.analiz_card_title{
+    font-size: 20px;
+    font-weight: 700;
+    color: #2A86B1;
+}
+.fa-tv{
+    color: #3FA5D5;
+}
+.analiz_card_btn{
+    width: 219px;
+    height: 33px;
+    background-color: #2A86B1;
+    font-size: 16px;
+    font-weight: 400;
+    border-radius: 30px;
+    color: white;
+}
+/* info */
+.info{
+    width: 1140px;
+    padding: 0 15px;
+    margin: 52px auto;
+    display: flex;
+    justify-content: space-between;
+}
+.cards{
+    width: 825px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.info_title{
+    font-size: 20px;
+    font-weight: 700;
+    color: #686868;
+}
+.cards_title{
+    color: #686868;
+}
+.info_text{
+    font-size: 16px;
+    font-weight: 400;
+    color: #545454;
+    padding: 15px;
+    background-color: white;
+    border-radius: 8px;
+}
+.cardss{
+    width: 199px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.workers_cards{
+    width: 255px;
+    height: 94px;
+    padding: 15px;
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 8px;
+}
+.worker_img{
+    width: 55px;
+    height: 55px;
+}
+.worker_image{
+    width: 55px;
+    height: 55px;
+}
+.worker_inf
+o{
+    width: 155px;
+    height: 41px;
+}
+.worker_info_title{
+    font-size: 17px;
+    font-weight: 400;
+    color: #323232;
+}
+.worker_info_text{
+    font-size: 14px;
+    font-weight: 300;
+    color: black;
+}
+
+
+/* footer  */
+
+.footer{
+    width: 100%;
+    height: 140px;
+    background-color: #3FA5D5;
+    display: flex;
+    align-items: center;
+}
+.footer_cards{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.footer_title{
+    font-size: 50px;
+    font-weight: 700;
+    color: white;
+}
+.footer_box{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.container{
+    width: 1110px;
+    margin: auto;
+}
+.footer_phone{
+    font-size: 18px;
+    font-weight: 700;
+    color: white;
+}
+.footer_email{
+    font-size: 16px;
+    font-weight: 400;
+    color: white;
+}
+
+
+/* navbar */
+.navbar{
+    width: 100px;
+    background-color: white;
+    padding: 30px 20px;
+    height: 100vh;
+    position: fixed;
+    left: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+    transition: 1s;
+}
+.navbar:hover{
+    width: 180px;
+}
+.navbar_lists{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.navbar_list{
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+.navbar_list_text{
+    font-size: 18px;
+    font-weight: 400;
+    color: #2A86B1;
+}
+.fa-address-book{
+    color: #939393;
+}
